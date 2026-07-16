@@ -13,12 +13,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.kerimunal.fr/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/kerim-unal1/">LinkedIn</a> ·
-  <a href="https://github.com/Vingt5">GitHub</a>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=Vingt5&color=blue" alt="Profile views" />
 </p>
 
@@ -73,7 +67,6 @@ Current target roles:
 | MSPR 1 - Security monitoring automation | Python automation, inventory data, supervision logic | [Repository](https://github.com/Vingt5/MSPR1) |
 | MSPR 2 - Secure infrastructure & hybrid cloud PRA | NGFW, VPN, VLAN, high availability, Azure target architecture | [Repository](https://github.com/Vingt5/MSPR2) |
 | MSPR 3 - Database security & service continuity | Database hardening, backup strategy, restoration and resilience | [Repository](https://github.com/Vingt5/MSPR3) |
-| Portfolio & CV hub | React, TypeScript, Vite, CV variants and public profile | [Website](https://www.kerimunal.fr/) |
 
 ---
 
