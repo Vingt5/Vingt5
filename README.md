@@ -1,13 +1,13 @@
 <h1 align="center">Vingt5</h1>
 
-<h3 align="center">IT Support | Systems & Networks | Junior Cybersecurity</h3>
+<h3 align="center">IT Support | Junior Cybersecurity | Systems & Networks</h3>
 
 <p align="center">
   <img src="cyber.gif" width="650" alt="Cybersecurity banner" />
 </p>
 
 <p align="center">
-  Available for IT support, systems, networks and junior cybersecurity roles<br />
+  Available for systems, networks and junior cybersecurity roles<br />
   Lyon, France<br />
   Background: EPSI Lyon - CYB3R XP Cybersecurity Track
 </p>
@@ -20,15 +20,15 @@
 
 ## Profile
 
-Junior IT and cybersecurity profile with hands-on experience in user support, troubleshooting, systems, networks and digital tooling.
+Junior IT and cybersecurity profile with hands-on experience in user support, troubleshooting, systems, networks, digital tooling and cyber project officer.
 
 I focus on practical, operational work: helping users, documenting procedures, maintaining IT environments, improving visibility, and applying security basics to real infrastructure and support contexts.
 
 Current target roles:
 
-- IT support technician
-- Systems and networks technician
-- Junior cybersecurity / SOC / Blue Team role
+- IT support 
+- Systems and networks 
+- Junior cybersecurity / SOC / Blue ( and Red ) Team role
 - Technical support with security and infrastructure responsibilities
 
 ---
@@ -92,8 +92,8 @@ Current target roles:
 
 ## Certifications & Learning
 
-- TOEIC Listening and Reading: 815/990 - CEFR B2 (2026)
-- PIX Digital Skills Certification: 394 (2024)
+- TOEIC (2026)
+- PIX Digital Skills Certification (2024)
 - Preparing: CompTIA Security+ (SY0-701)
 - Preparing: Cisco CyberOps Associate
 - Preparing: Google Cybersecurity Engineer
