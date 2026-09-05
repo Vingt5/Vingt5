@@ -20,15 +20,15 @@
 
 ## Profile
 
-Junior IT and cybersecurity profile with hands-on experience in user support, troubleshooting, systems, networks, digital tooling and cyber project officer.
+Junior cybersecurity and IT profile with hands-on experience in user support, troubleshooting, systems, networks, digital tooling and cyber project officer.
 
 I focus on practical, operational work: helping users, documenting procedures, maintaining IT environments, improving visibility, and applying security basics to real infrastructure and support contexts.
 
 Current target roles:
 
-- IT support 
-- Systems and networks 
 - Junior cybersecurity / SOC / Blue ( and Red ) Team role
+- Systems and networks 
+- IT support 
 - Technical support with security and infrastructure responsibilities
 
 ---
@@ -94,10 +94,10 @@ Current target roles:
 
 - TOEIC (2026)
 - PIX Digital Skills Certification (2024)
-- Preparing: CompTIA Security+ (SY0-701)
-- Preparing: Cisco CyberOps Associate
-- Preparing: Google Cybersecurity Engineer
-- Preparing: Google Cloud Digital Leader
+- CompTIA Security+ (SY0-701)
+- Cisco CyberOps Associate
+- Google Cybersecurity Engineer
+- Google Cloud Digital Leader
 
 ---
 
