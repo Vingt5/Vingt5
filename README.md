@@ -36,7 +36,7 @@ Current target roles:
 
 ## Technical Stack
 
-### Professional Support & Workplace
+### Support & Workplace
 
 <p align="center">
   <img src="https://img.shields.io/badge/Windows_10%2F11-0078D4?style=for-the-badge" alt="Windows 10/11" />
@@ -47,18 +47,11 @@ Current target roles:
   <img src="https://img.shields.io/badge/SCCM-5C2D91?style=for-the-badge" alt="SCCM" />
   <img src="https://img.shields.io/badge/Incident_Troubleshooting-0078D4?style=for-the-badge" alt="Incident Troubleshooting" />
   <img src="https://img.shields.io/badge/Technical_Documentation-455A64?style=for-the-badge" alt="Technical Documentation" />
-</p>
-
-### Current Learning
-
-<p align="center">
   <img src="https://img.shields.io/badge/Okta-007DC1?style=for-the-badge" alt="Okta" />
   <img src="https://img.shields.io/badge/iOS-333333?style=for-the-badge" alt="iOS" />
 </p>
 
-### Projects, Scripting & Development
-
-Project work and existing technical foundations.
+### Scripting & Development
 
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&amp;logo=linux&amp;logoColor=white" alt="Linux" />
@@ -72,7 +65,7 @@ Project work and existing technical foundations.
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
 </p>
 
-### Networking & Security Fundamentals
+### Networking & Security
 
 <p align="center">
   <img src="https://img.shields.io/badge/Networking-00599C?style=for-the-badge" alt="Networking" />
@@ -97,7 +90,7 @@ Personal use and projects.
   <img src="https://img.shields.io/badge/Automation-7C3AED?style=for-the-badge" alt="Automation" />
 </p>
 
-### Tools to Explore — Administration & Development
+### Administration & Development
 
 <p align="center">
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell" />
@@ -109,7 +102,7 @@ Personal use and projects.
   <img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge" alt="React" />
 </p>
 
-### Tools to Explore — Networking & Virtualization
+### Networking & Virtualization
 
 <p align="center">
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge" alt="Wireshark" />
@@ -120,7 +113,7 @@ Personal use and projects.
   <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge" alt="VirtualBox" />
 </p>
 
-### Tools to Explore — Monitoring & Backup
+### Monitoring & Backup
 
 <p align="center">
   <img src="https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge" alt="Zabbix" />
