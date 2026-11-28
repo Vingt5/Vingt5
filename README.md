@@ -8,8 +8,7 @@
 
 <p align="center">
   Available for systems, networks and junior cybersecurity roles<br />
-  Lyon, France<br />
-  Background: EPSI Lyon - CYB3R XP Cybersecurity Track
+  Lyon, France
 </p>
 
 <p align="center">
