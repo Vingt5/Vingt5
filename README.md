@@ -22,6 +22,8 @@
 
 Junior cybersecurity and IT profile with hands-on experience in user support, troubleshooting, systems, networks, digital tooling and cyber project officer.
 
+I currently provide Level 1 to Level 3 IT support in the luxury sector.
+
 I focus on practical, operational work: helping users, documenting procedures, maintaining IT environments, improving visibility, and applying security basics to real infrastructure and support contexts.
 
 Current target roles:
@@ -72,7 +74,7 @@ Current target roles:
 
 ## Practical Experience
 
-- IT support and troubleshooting for users, workstations, software and peripherals
+- Level 1 to Level 3 IT support in the luxury sector, troubleshooting issues for users, workstations, software and peripherals
 - Maintenance and follow-up of IT equipment and internal procedures
 - Website updates, digital communication assets and documentation
 - Cybersecurity awareness, personal data protection and educational material creation
